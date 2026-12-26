@@ -8,3 +8,5 @@ git:
       command: delta --dark --paging=never
   commit:
     signOff: true
+update:
+  method: never
