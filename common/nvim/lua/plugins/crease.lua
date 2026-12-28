@@ -1,4 +1,6 @@
 return {
 	"MarcusSanchez/crease.nvim",
-	opts = {},
+	opts = {
+		close_imports = false,
+	},
 }
