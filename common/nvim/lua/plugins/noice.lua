@@ -6,6 +6,15 @@ return {
 			{
 				filter = {
 					event = "notify",
+					find = "gopls: 0: getting file for InlayHint: context canceled",
+				},
+				opts = {
+					skip = true,
+				},
+			},
+			{
+				filter = {
+					event = "notify",
 					find = "No information available",
 				},
 				opts = {
